@@ -7,11 +7,11 @@ The application is designed for users who are learning any foreign language and 
 It is especially useful for learners who study a language using multiple sources, such as textbooks, online courses, videos, podcasts, or language apps. Instead of keeping vocabulary scattered across different notes and platforms, users can collect all their words in one place and practice them through built-in exercises.
 
 # Technologies used
-Frontend:
+**Frontend**:
 * React
 * Electron
 * CSS, HTML
 * Vite
-Backend:
+**Backend**:
 * Clojure
 * Leiningen
