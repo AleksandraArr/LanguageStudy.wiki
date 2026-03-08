@@ -8,7 +8,8 @@ Users can create an account and securely log in to the application. Each user ha
 Users can easily manage their personal vocabulary list. The application allows them to:
 * Add new words
 * Edit existing words
-* Delete words they no longer need
+* Delete words they no longer need 
+
 When adding a word, the user provides: the word, its translation and a category.
 
 This helps users organize their vocabulary in a structured and meaningful way.
